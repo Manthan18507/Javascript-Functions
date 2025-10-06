@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Functions in HTML</title>
+    </head>
+    <body>
+        <button onclick="myfunction(5,7)">Execute JS Functions</button>
+        <button onclick="myfunction()">Click me</button>
+        <p id="demo"></p>
+        <p id="demo1"></p>
+            <p id="demo2"></p>
+        <script>
+            function myfunction(x, y){
+            var result= x+y;
+            document.write(result);}
+
+            var b=5;
+            function myfunction() {
+                var a=4;
+                document.getElementById("demo") .innerHTML = b * a;
+            }
+            document.getElementById("demo1").innerHTML = b;
+            document.getElementById("demo2").innerHTML = a;
+      </script>
+    </body>
+</html>
